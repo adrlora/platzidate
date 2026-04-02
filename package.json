@@ -1,0 +1,12 @@
+{
+  "name": "platzidate",
+  "version": "1.0.0",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["date","nodejs"],
+  "author": "Adrian Lora <adrian.lora@gmail.com>",
+  "license": "MIT",
+  "description": "Una utilidad para manejar fechas en formatos timestamp y  long time"
+}
